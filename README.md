@@ -14,7 +14,8 @@
 
 ## 🚀 About Me
 
-- 3rd-year CS Student (Data Science & AI) at UWM Olsztyn  
+- 3rd-year CS Student (Data Science & AI) at UWM Olsztyn
+- Board member software development society "GROT"
 - Former AI Society "Czarna Magia" member
 
 ## 🌱 Currently...
