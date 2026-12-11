@@ -24,6 +24,7 @@
 ## 💡 Projects
 
 - OmniSport - Backend Api for martial arts club menagement (coaches, members, passes, payments)
+- Sluchawa - Python developer - system for capturing, transcribing, and summarizing conversations, centered around a multi-stage audio and text processing pipeline
 - Wyroczna - assistance - A RAG system concerning UWM in Olsztyn, the Faculty of Mathematics and Computer Science (WMII), and the "Czarna Magia" AI student research club.
 
 ## 🛠️ Tech Stack
