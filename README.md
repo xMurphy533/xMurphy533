@@ -23,9 +23,9 @@
 
 ## 💡 Projects
 
-- OmniSport - Backend Api for martial arts club menagement (coaches, members, passes, payments)
-- Sluchawa - Python developer - system for capturing, transcribing, and summarizing conversations, centered around a multi-stage audio and text processing pipeline
-- Wyroczna - assistance - A RAG system concerning UWM in Olsztyn, the Faculty of Mathematics and Computer Science (WMII), and the "Czarna Magia" AI student research club.
+- [OmniSport](https://github.com/xMurphy533/OmniSportv2) - Backend Api for martial arts club menagement (coaches, members, passes, payments)
+- [Sluchawa] (https://github.com/NowakowskiKonrad/sluchawa) - Python developer - system for capturing, transcribing, and summarizing conversations, centered around a multi-stage audio and text processing pipeline
+- [Wyroczna] (https://github.com/knsiczarnamagia/wave-monorepo/tree/main/wyrocznia) - assistance - A RAG system concerning UWM in Olsztyn, the Faculty of Mathematics and Computer Science (WMII), and the "Czarna Magia" AI student research club.
 
 ## 🛠️ Tech Stack
 
@@ -34,16 +34,20 @@
   <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
   <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" alt="Hibernate" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="REST API" />
   <img src="https://img.shields.io/badge/JUnit5-25A162?style=for-the-badge&logo=junit5&logoColor=white" alt="JUnit" />
   <img src="https://img.shields.io/badge/Mockito-795548?style=for-the-badge&logo=mockito&logoColor=white" alt="Mockito" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Testcontainers-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Testcontainers" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 ## 🔗 Connect With Me
