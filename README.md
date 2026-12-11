@@ -24,8 +24,8 @@
 ## 💡 Projects
 
 - [OmniSport](https://github.com/xMurphy533/OmniSportv2) - Backend Api for martial arts club menagement (coaches, members, passes, payments)
-- [Sluchawa] (https://github.com/NowakowskiKonrad/sluchawa) - Python developer - system for capturing, transcribing, and summarizing conversations, centered around a multi-stage audio and text processing pipeline
-- [Wyroczna] (https://github.com/knsiczarnamagia/wave-monorepo/tree/main/wyrocznia) - assistance - A RAG system concerning UWM in Olsztyn, the Faculty of Mathematics and Computer Science (WMII), and the "Czarna Magia" AI student research club.
+- [Sluchawa](https://github.com/NowakowskiKonrad/sluchawa) - Python developer - system for capturing, transcribing, and summarizing conversations, centered around a multi-stage audio and text processing pipeline
+- [Wyroczna](https://github.com/knsiczarnamagia/wave-monorepo/tree/main/wyrocznia) - assistance - A RAG system concerning UWM in Olsztyn, the Faculty of Mathematics and Computer Science (WMII), and the "Czarna Magia" AI student research club.
 
 ## 🛠️ Tech Stack
 
